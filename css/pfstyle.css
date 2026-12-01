@@ -1,0 +1,38 @@
+@charset "utf-8";
+
+* {box-sizing: border-box; margin: 0; padding: 0; font-family: "Pretendard Variable", Pretendard, sans-serif; color: #222;}
+li {list-style: none;}
+a {text-decoration: none; color: #222;}
+i, em {font-style: normal;}
+button {background: none; border: none; cursor: pointer;}
+
+body {background-color: #eee; font-family: sans-serif;}
+.wrap {max-width: 1297px; margin: 0 auto;}
+.pf_header {position: relative;}
+h1 {padding: 32px 40px 0; font-size: 32px; color: rgb(204, 0, 0);}
+h1 + p {margin-top: 8px; padding: 0 40px; font-weight: 700; font-size: 20px;}
+.btn_tocafe {position: absolute; right: 0; bottom: 0; width: 12px; height: 12px; background-color: #c00; text-indent: -9999px; font-size: 0;}
+.btn_tocafe:before {content: ''; display: inline-block; width: 6px; height: 2px; background-color: #fff; position: absolute; left: 3px; top: 3px;}
+.btn_tocafe:after {content: ''; display: inline-block; width: 6px; height: 2px; background-color: #fff; position: absolute; left: 3px; bottom: 3px;}
+.pf_content {position: relative; margin-top: 32px; padding: 40px 0 150px 350px; border-top:1px solid #ccc; min-height: 100vh;}
+.profile_area {position: absolute; left: 40px; top: 50px;}
+.profile_area .picture {width: 120px; height: 150px; border-radius: 45%; padding: 4px; background-color: #fff9f3; border: 1px solid #ccc; overflow: hidden;}
+.profile_area .picture img {width: 100%; height: 100%; border-radius: 45%; object-fit: cover; object-position: center top;}
+.profile_area .name {margin-top: 16px; font-weight: 700; font-size: 20px; font-family: serif;}
+.profile_area .slogun {margin-top: 16px; font-size: 16px; color: #666;}
+.recent_area {margin-top: 40px;}
+.recent_area h2 {padding-bottom: 8px; border-bottom: 1px solid #d1d1d1; font-weight: 700; font-size: 22px;}
+.pf_list {margin-top: 20px;}
+.pf_list li + li {margin-top: 60px;}
+.pf_list li a {}
+.pf_list li a h3 {font-weight: 700; font-size: 28px;}
+.pf_list li a p.date {margin-top: 12px;}
+.pf_list li a p.company {margin-top: 12px; font-size: 14px; color: #666;}
+.pf_list li a p.detail {margin-top: 12px;}
+.pf_list li a p.detail .point {font-weight: 700;}
+.pf_footer {width: 100%; height: 100px; background-color: #c00;}
+.pf_footer .inner_wrap {max-width: 1297px; margin: 0 auto; padding: 40px 0 0 36px;}
+.pf_footer .inner_wrap p {font-size: 14px; color: #fff;}
+.pagination {position: fixed; right: 0; top: 50%; transform: translateY(-50%); border: 1px solid #999; border-radius: 4px;}
+.pagination a {display: block; width: 40px; height: 40px; line-height: 40px; text-align: center; font-weight: 500; font-size: 14px;}
+.pagination a + a {border-top: 1px solid #999;}
